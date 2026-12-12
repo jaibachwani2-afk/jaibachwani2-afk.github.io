@@ -12,6 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jaibachwani.com" />
   <link rel="canonical" href="https://jaibachwani.com" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
@@ -203,15 +204,11 @@
       transition: transform .5s cubic-bezier(.22, 1, .36, 1);
     }
 
-    summary:hover::before,
-    summary:focus-visible::before,
     details[open] summary::before {
       transform: scaleX(1);
       transform-origin: left;
     }
 
-    summary:hover,
-    summary:focus-visible,
     details[open] summary { color: var(--paper); }
 
     summary::-webkit-details-marker { display: none; }
@@ -231,8 +228,6 @@
       transition: transform .45s cubic-bezier(.22, 1, .36, 1);
     }
 
-    summary:hover .section-title,
-    summary:focus-visible .section-title,
     details[open] .section-title { transform: translateX(8px); }
 
     .section-mark {
@@ -248,11 +243,20 @@
       transform: rotate(45deg);
     }
 
-    summary:hover .section-number,
-    summary:focus-visible .section-number,
     details[open] .section-number,
-    summary:hover .section-mark,
-    summary:focus-visible .section-mark { color: var(--paper); }
+    details[open] .section-mark { color: var(--paper); }
+
+    @media (hover: hover) and (pointer: fine) {
+      summary:hover::before {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+
+      summary:hover { color: var(--paper); }
+      summary:hover .section-title { transform: translateX(8px); }
+      summary:hover .section-number,
+      summary:hover .section-mark { color: var(--paper); }
+    }
 
     .section-content {
       max-width: 620px;
@@ -405,7 +409,7 @@
             <span class="section-mark" aria-hidden="true">+</span>
           </summary>
           <div class="section-content">
-            <p>Junior at Indiana University’s Kelley School of Business, studying Economic Consulting, Business Analytics, and Sustainable Business. Joining DPO&amp;Co. in Chicago as a Summer 2027 Business Analyst, working across private equity strategy consulting and principal investing. Also serving on the advisory board of Kelley’s Institute for Environmental &amp; Social Sustainability.</p>
+            <p>Junior at Indiana University’s Kelley School of Business, studying Economic Consulting, Business Analytics, and Sustainable Business. Joining DPO&amp;Co. in Chicago in Summer 2027, working across private equity strategy consulting and principal investing. On campus, leading student consulting initiatives and serving on a Kelley student advisory board. Also supporting fellow students through academic coaching and mentorship.</p>
             <div class="section-meta">Education · Current roles</div>
           </div>
         </details>
@@ -417,7 +421,7 @@
             <span class="section-mark" aria-hidden="true">+</span>
           </summary>
           <div class="section-content">
-            <p>Worked with Cribdata’s founding team in Barcelona on market research and strategic positioning. Previously supported operations and active development projects at JRG Innovative Concepts in Nashville.</p>
+            <p>Worked alongside Cribdata’s founding team in Barcelona, identifying new market opportunities and informing the company’s commercial strategy while developing automated business development processes. Previously worked in investor relations at JRG Innovative Concepts in Nashville, supporting real estate investment analysis and the day-to-day operations of active development projects.</p>
             <div class="section-meta">Cribdata · JRG Innovative Concepts</div>
           </div>
         </details>
@@ -429,7 +433,7 @@
             <span class="section-mark" aria-hidden="true">+</span>
           </summary>
           <div class="section-content">
-            <p>Building The Macro Signalhouse, an independent platform for accessible economic data and weekly analysis, while writing Runnanomics. On campus, leading Do More Run Club and staying involved through student leadership and peer support.</p>
+            <p>Building The Macro Signalhouse, an independent economic research platform integrating live U.S. macroeconomic data with weekly analysis, and leading an editorial team focused on making economics more accessible. Producing Runnomics, a short-form series exploring business and economics through the lens of everyday life. Founded and currently lead Do More Run Club at Indiana University, a community centered on personal growth through endurance running with an emphasis on philanthropy.</p>
             <div class="section-meta">Independent work · Campus involvement</div>
           </div>
         </details>
